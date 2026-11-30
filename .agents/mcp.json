@@ -1,0 +1,38 @@
+{
+  "mcpServers": {
+    "context7": {
+      "type": "http",
+      "url": "https://mcp.context7.com/mcp"
+    },
+    "serena": {
+      "env": {
+        "SERENA_LOG_LEVEL": "info"
+      },
+      "available_tools": [
+        "initial_instructions",
+        "serena_repl"
+      ],
+      "command": "oma",
+      "args": [
+        "bridge",
+        "--context",
+        "oma"
+      ]
+    },
+    "aside": {
+      "command": "aside",
+      "args": [
+        "mcp"
+      ]
+    }
+  },
+  "memoryConfig": {
+    "provider": "file",
+    "basePath": ".agents/state/memories",
+    "tools": {
+      "read": "Read",
+      "write": "Write",
+      "edit": "Edit"
+    }
+  }
+}
